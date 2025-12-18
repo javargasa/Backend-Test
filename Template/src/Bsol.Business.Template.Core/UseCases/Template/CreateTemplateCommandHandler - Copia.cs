@@ -12,7 +12,7 @@ using Bsol.Business.Template.SharedKernel.Interfaces;
 
 namespace Bsol.Business.Template.Core.UseCases.Template;
 
-public class CreateTemplateCommandHandler(SharedKernel.Interfaces.IRepository<TemplateAggregate.Template> _repository,
+public class CreateTransactionCommandHandler(SharedKernel.Interfaces.IRepository<TemplateAggregate.Template> _repository,
     IPokeApiService _pokeApiService) : ICommandHandler<CreateTemplateCommand, Result<Guid>>
 {
     public async Task<Result<Guid>> Handle(CreateTemplateCommand request, CancellationToken cancellationToken)
